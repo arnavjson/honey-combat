@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://dfkxvxbsoc4wd"]
+
+[ext_resource type="Script" uid="uid://daa4jdixvrhl2" path="res://Scripts/pih.gd" id="1_htoxp"]
+[ext_resource type="PackedScene" uid="uid://cw6fsenty817n" path="res://rsc/pih.glb" id="2_0pldv"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_al7xo"]
+radius = 0.72558594
+height = 3.3815324
+
+[node name="pih" type="CharacterBody3D" unique_id=644297133 node_paths=PackedStringArray("head_look_modifier")]
+transform = Transform3D(0.615, 0, 0, 0, -2.6882503e-08, -0.6150001, 0, 0.615, -2.6882509e-08, 0, 0, 0)
+script = ExtResource("1_htoxp")
+head_look_modifier = NodePath("thePih/Sketchfab_model/ff5150d6a825427a9a9c1d86002fc269_fbx/Object_2/RootNode/8(C)_ Pig_White/Object_5/Skeleton3D/LookAtModifier3D")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=895033269]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1099187293]
+transform = Transform3D(1.12, 0, 0, 0, 1.12, 0, 0, -1.4210855e-14, 1.12, -0.09892598, -0.1917687, -1.3132011)
+shape = SubResource("CapsuleShape3D_al7xo")
+debug_color = Color(0.93199104, 0.21338117, 0.39194557, 0.41960785)
+
+[node name="thePih" parent="." unique_id=1065214154 instance=ExtResource("2_0pldv")]
+transform = Transform3D(-150, 1.3113417e-05, 6.5567083e-06, -6.5567083e-06, 2.8660283e-13, -150, -1.3113417e-05, -150, 2.8660283e-13, 0, 0, 0)
+
+[node name="Skeleton3D" parent="thePih/Sketchfab_model/ff5150d6a825427a9a9c1d86002fc269_fbx/Object_2/RootNode/8(C)_ Pig_White/Object_5" parent_id_path=PackedInt32Array(1065214154, 2128943906) index="0" unique_id=1881619919]
+bones/2/position = Vector3(0, 1.0933592, -0.5986293)
+bones/2/rotation = Quaternion(0.6968078, -0.12024516, 0.6968078, -0.12024554)
+bones/3/position = Vector3(-0.060317907, -0.052407086, 0.30341855)
+bones/3/rotation = Quaternion(-0.39732838, 0.8953445, -0.016626097, 0.20052953)
+bones/4/rotation = Quaternion(4.2624158e-18, -3.1972728e-17, -0.89795196, 0.44009373)
+bones/5/rotation = Quaternion(-0.054007277, -0.04312654, 0.6524792, 0.75464845)
+bones/6/rotation = Quaternion(-0.13121936, 0.039819356, -0.09742257, 0.98575085)
+bones/7/position = Vector3(-0.060317874, -0.052407127, -0.30341855)
+bones/7/rotation = Quaternion(0.79291373, 0.60119444, -0.095407635, -0.027396537)
+bones/8/rotation = Quaternion(3.4036014e-17, -2.2854213e-17, -0.6019937, 0.79850096)
+bones/9/rotation = Quaternion(-0.06496532, -0.022855312, 0.3982565, 0.91468513)
+bones/10/rotation = Quaternion(-0.02903137, 0.012269804, 0.050278507, 0.9982378)
+bones/11/position = Vector3(0.29192522, 0.0018124995, -1.2393801e-22)
+bones/11/rotation = Quaternion(-8.018518e-19, -1.2290274e-17, -0.10996753, 0.9939352)
+bones/11/scale = Vector3(0.9816369, 0.9478555, 0.947552)
+bones/12/position = Vector3(0.2844335, -6.537974e-05, 4.7683715e-09)
+bones/12/rotation = Quaternion(2.2204463e-16, 4.357626e-15, -0.12115397, 0.9926338)
+bones/12/scale = Vector3(1.0020363, 0.9983599, 0.9997208)
+bones/13/position = Vector3(0.296798, -0.00031933328, -1.2466038e-28)
+bones/13/rotation = Quaternion(-1.0016064e-08, -2.4686918e-07, -0.040494237, 0.99917984)
+bones/13/scale = Vector3(1.0189022, 1.0548006, 1.0556048)
+bones/14/position = Vector3(0.00538643, -0.21337532, 0.10044714)
+bones/14/rotation = Quaternion(-0.48746678, 0.75592804, 0.40420222, 0.16604109)
+bones/14/scale = Vector3(1.0000656, 1.0000806, 0.9998529)
+bones/15/rotation = Quaternion(-0.18231487, 0.4545069, -0.33593675, 0.80456907)
+bones/15/scale = Vector3(1.0000257, 1.0000901, 0.9998841)
+bones/16/rotation = Quaternion(-3.463896e-14, -2.3092639e-14, 0.5291505, 0.848528)
+bones/16/scale = Vector3(0.99995446, 1.0000445, 0.999999)
+bones/17/rotation = Quaternion(0.18232569, -0.16529945, -0.005575858, 0.9692277)
+bones/17/scale = Vector3(0.9999601, 1.0000777, 0.9999642)
+bones/18/rotation = Quaternion(0.0004447582, -0.0011463877, 0.12624043, 0.9919989)
+bones/18/scale = Vector3(0.9999999, 1.0000005, 0.99999964)
+bones/19/rotation = Quaternion(0.8388719, 0.31487077, -0.24961641, 0.36720842)
+bones/19/scale = Vector3(1.000059, 1.0000685, 0.99987143)
+bones/20/rotation = Quaternion(-0.23933035, 0.42968842, -0.44240415, 0.74991167)
+bones/20/scale = Vector3(1.0000163, 1.0000974, 0.9998863)
+bones/21/rotation = Quaternion(0, 0, 0.75023556, 0.6611707)
+bones/21/scale = Vector3(0.99995625, 1.0000428, 0.999999)
+bones/22/rotation = Quaternion(0.18779945, -0.14512596, -0.3239086, 0.9158346)
+bones/22/scale = Vector3(0.9999575, 1.0000783, 0.9999642)
+bones/23/rotation = Quaternion(0.0031514422, -0.012811855, 0.21082668, 0.9774345)
+bones/23/scale = Vector3(0.9999989, 1.0000019, 0.99999917)
+bones/24/position = Vector3(0.20717734, 0.0031227898, -1.0587912e-22)
+bones/24/rotation = Quaternion(3.018538e-18, -2.5210121e-17, -0.16426799, 0.98641574)
+bones/24/scale = Vector3(0.9999991, 1.000001, 1)
+bones/25/rotation = Quaternion(1.1992775e-18, -1.6646154e-18, -0.20480245, 0.97880334)
+bones/25/scale = Vector3(0.9999993, 1.0000007, 1)
+bones/26/rotation = Quaternion(-6.3924055e-17, 3.9085938e-17, -0.35940567, 0.93318146)
+bones/26/scale = Vector3(0.9999787, 1.0000193, 1)
+bones/27/rotation = Quaternion(-0.3010534, 0.7187417, 0.57744443, 0.24358816)
+bones/27/scale = Vector3(1.0000893, 1.000128, 0.9997837)
+bones/28/rotation = Quaternion(-0.00019710814, 0.0962734, 0.0044541145, 0.99534494)
+bones/28/scale = Vector3(1.0000029, 1, 0.9999971)
+bones/29/rotation = Quaternion(0.72049415, 0.30524728, -0.23835084, 0.57524)
+bones/29/scale = Vector3(1.0000914, 1.000128, 0.99978155)
+bones/30/rotation = Quaternion(-0.00029533214, 0.11776833, 0.0044387304, 0.99303114)
+bones/30/scale = Vector3(1.0000018, 1, 0.99999815)
+bones/31/rotation = Quaternion(7.1346816e-17, 7.0490135e-17, 0.80400157, 0.59462726)
+bones/31/scale = Vector3(0.9999542, 1.0000458, 1)
+bones/32/position = Vector3(-0.13965328, -0.14522953, -1.2393808e-22)
+bones/32/rotation = Quaternion(-0.56309754, 0.8263904, 1.1004052e-07, -7.498097e-08)
+bones/32/scale = Vector3(1.0043604, 1, 1)
+
+[node name="LookAtModifier3D" type="LookAtModifier3D" parent="thePih/Sketchfab_model/ff5150d6a825427a9a9c1d86002fc269_fbx/Object_2/RootNode/8(C)_ Pig_White/Object_5/Skeleton3D" index="1" unique_id=814624196]
+bone_name = "Neck_01_023"
+bone = 24
+forward_axis = 0
+use_angle_limitation = true
+symmetry_limitation = true
+primary_limit_angle = 2.7925267
+primary_damp_threshold = 1.0
+secondary_limit_angle = 1.7453293
+secondary_damp_threshold = 0.56
+
+[node name="AnimationPlayer" parent="thePih" index="1" unique_id=660140829]
+autoplay = &"run"
+
+[editable path="thePih"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bx8jw6fcqm8tm"
+path="res://.godot/imported/pih sound.mp3-e6adf0654495a299d7ec6ce71ac4f67b.mp3str"
+
+[deps]
+
+source_file="res://sounds/pih sound.mp3"
+dest_files=["res://.godot/imported/pih sound.mp3-e6adf0654495a299d7ec6ce71ac4f67b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
