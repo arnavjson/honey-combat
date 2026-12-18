@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://daa4jdixvrhl2" path="res://Scripts/pih.gd" id="1_htoxp"]
 [ext_resource type="PackedScene" uid="uid://cw6fsenty817n" path="res://rsc/pih.glb" id="2_0pldv"]
+[ext_resource type="AudioStream" uid="uid://bx8jw6fcqm8tm" path="res://sounds/pih sound.mp3" id="3_0pldv"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_al7xo"]
 radius = 0.72558594
@@ -22,7 +23,7 @@ debug_color = Color(0.93199104, 0.21338117, 0.39194557, 0.41960785)
 [node name="thePih" parent="." unique_id=1065214154 instance=ExtResource("2_0pldv")]
 transform = Transform3D(-150, 1.3113417e-05, 6.5567083e-06, -6.5567083e-06, 2.8660283e-13, -150, -1.3113417e-05, -150, 2.8660283e-13, 0, 0, 0)
 
-[node name="Skeleton3D" parent="thePih/Sketchfab_model/ff5150d6a825427a9a9c1d86002fc269_fbx/Object_2/RootNode/8(C)_ Pig_White/Object_5" parent_id_path=PackedInt32Array(1065214154, 2128943906) index="0" unique_id=1881619919]
+[node name="Skeleton3D" parent="thePih/Sketchfab_model/ff5150d6a825427a9a9c1d86002fc269_fbx/Object_2/RootNode/8(C)_ Pig_White/Object_5" parent_id_path=PackedInt32Array(1065214154, 366970010) index="0" unique_id=1633784495]
 bones/2/position = Vector3(0, 1.0933592, -0.5986293)
 bones/2/rotation = Quaternion(0.6968078, -0.12024516, 0.6968078, -0.12024554)
 bones/3/position = Vector3(-0.060317907, -0.052407086, 0.30341855)
@@ -97,7 +98,12 @@ primary_damp_threshold = 1.0
 secondary_limit_angle = 1.7453293
 secondary_damp_threshold = 0.56
 
-[node name="AnimationPlayer" parent="thePih" index="1" unique_id=660140829]
+[node name="AnimationPlayer" parent="thePih" index="1" unique_id=676845352]
 autoplay = &"run"
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="thePih" unique_id=2072238410]
+stream = ExtResource("3_0pldv")
+volume_db = -6.936
+autoplay = true
 
 [editable path="thePih"]

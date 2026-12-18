@@ -12,8 +12,8 @@ dest_files=["res://.godot/imported/pih sound.mp3-e6adf0654495a299d7ec6ce71ac4f67
 
 [params]
 
-loop=false
-loop_offset=0
-bpm=0
+loop=true
+loop_offset=0.001
+bpm=0.0
 beat_count=0
 bar_beats=4
