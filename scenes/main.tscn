@@ -7,8 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://c3xq3bhdlrxuh" path="res://rsc/simple_castle_gate.glb" id="5_85g3d"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_7mycd"]
-vertices = PackedVector3Array(-182.29099, 135.41022, 34.73919, -182.29099, 135.41022, 82.48919, 10.709015, 135.41022, 82.48919, 10.709015, 135.41022, 34.73919)
-polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1)]
+vertices = PackedVector3Array(-182.29099, 135.4772, 34.83498, -182.29099, 135.4772, 82.334984, 10.709015, 135.4772, 82.334984, 10.709015, 135.4772, 34.83498, -182.04099, 133.7272, 35.08498, -182.04099, 133.7272, 82.334984, 10.709015, 133.7272, 82.334984, 10.709015, 133.7272, 35.08498)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1), PackedInt32Array(7, 6, 4), PackedInt32Array(4, 6, 5)]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_al7xo"]
 size = Vector3(60, 5, 15)
@@ -119,7 +119,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16316795, 0)
 shape = SubResource("BoxShape3D_al7xo")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/FLOOR" unique_id=1448222723]
-transform = Transform3D(60, 0, 0, 0, 5, 0, 0, 0, 15, 0, 0, 0)
+transform = Transform3D(59.999996, 0, 0, 0, 5, 0, 0, 0, 14.999999, 0, -0.37257957, 0)
 mesh = SubResource("BoxMesh_al7xo")
 
 [node name="Terrain3D" type="Terrain3D" parent="NavigationRegion3D" unique_id=1818602805]
